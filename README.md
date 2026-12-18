@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alanweslley"><img src="https://img.shields.io/badge/LinkedIn-alanweslley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-BR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="São Paulo" />
+  <img src="https://img.shields.io/badge/BR-1f6feb?style=for-the-badgehttps://img.shields.io/badge/BR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Brasil"logo=googlemapshttps://img.shields.io/badge/BR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Brasil"logoColor=white" alt="Brasil" />
 </p>
 
 ### Stack
