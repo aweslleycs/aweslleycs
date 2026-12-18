@@ -1,17 +1,17 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b3d91,100:1f6feb&height=200&section=header&text=Alan%20Weslley&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Supervisor%20hands-on%20%C2%B7%20Multicloud%20%C2%B7%20Observabilidade&descAlignY=60&descSize=18" width="100%" alt="Alan Weslley" />
+<h1 align="center">Alan Weslley</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=Supervisor+hands-on+de+opera%C3%A7%C3%B5es+de+TI;Ambientes+multicloud%3A+Azure+e+AWS;Entusiasta+de+monitoramento;Zabbix+%C2%B7+Prometheus+%C2%B7+Grafana" alt="Supervisor hands-on de operações de TI" />
+  <b>Supervisor hands-on · Multicloud · Observabilidade</b>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=640&height=36&lines=Entusiasta+de+monitoramento;Zabbix+%C2%B7+Prometheus+%C2%B7+Grafana;Ambientes+multicloud%3A+Azure+e+AWS" alt="Entusiasta de monitoramento" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/alanweslley"><img src="https://img.shields.io/badge/LinkedIn-alanweslley-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <img src="https://img.shields.io/badge/S%C3%A3o%20Paulo-BR-1f6feb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="São Paulo" />
 </p>
-
-### Sobre
-
-Lidero a equipe de infraestrutura e suporte da TICWay e continuo com a mão no terminal: ambientes híbridos e multicloud de missão crítica, com foco em disponibilidade e SLA. Monitoramento é a parte de que mais gosto, com Zabbix, Prometheus e Grafana para ver a falha antes do cliente.
 
 ### Stack
 
@@ -39,5 +39,3 @@ Lidero a equipe de infraestrutura e suporte da TICWay e continuo com a mão no t
 <p align="center">
   <a href="https://github.com/aweslleycs/homelab"><img src="https://github-readme-stats.vercel.app/api/pin/?username=aweslleycs&repo=homelab&theme=github_dark&border_color=30363d&description_lines_count=3" alt="homelab" /></a>
 </p>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,100:0b3d91&height=120&section=footer" width="100%" alt="" />
